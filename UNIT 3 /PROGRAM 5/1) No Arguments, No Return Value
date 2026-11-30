@@ -1,0 +1,20 @@
+
+#include <stdio.h>
+
+void area()
+{
+    int b, h, a;
+
+    printf("Enter base and height: ");
+    scanf("%d%d", &b, &h);
+
+    a = (b * h) / 2;
+
+    printf("Area = %d", a);
+}
+
+int main()
+{
+    area();
+    return 0;
+}
