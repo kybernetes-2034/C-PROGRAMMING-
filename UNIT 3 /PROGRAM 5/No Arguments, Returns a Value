@@ -1,0 +1,23 @@
+
+#include <stdio.h>
+
+int area()
+{
+    int b, h;
+
+    printf("Enter base and height: ");
+    scanf("%d%d", &b, &h);
+
+    return (b * h) / 2;
+}
+
+int main()
+{
+    int a;
+
+    a = area();
+
+    printf("Area = %d", a);
+
+    return 0;
+}
