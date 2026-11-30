@@ -1,20 +1,25 @@
-
 #include <stdio.h>
 
-void area(int b, int h)
+void area(int base, int height)
 {
-    int a = (b * h) / 2;
-    printf("Area = %d", a);
+    int result;
+
+    result = (base * height) / 2;
+
+    printf("Area of triangle = %d\n", result);
 }
 
 int main()
 {
-    int b, h;
+    int base, height;
 
-    printf("Enter base and height: ");
-    scanf("%d%d", &b, &h);
+    printf("Enter base: ");
+    scanf("%d", &base);
 
-    area(b, h);
+    printf("Enter height: ");
+    scanf("%d", &height);
+
+    area(base, height);
 
     return 0;
 }
